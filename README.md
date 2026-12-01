@@ -30,7 +30,7 @@
   <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：44；主要贡献组织项目：36；作品获星：41">
 </picture>
 
-<sub>数据更新于 2026-11-30 08:44:37 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-01 16:17:56 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
@@ -121,7 +121,6 @@
 - [CyanBukkit/Codex-CTX-Guard](https://github.com/CyanBukkit/Codex-CTX-Guard) — [Commit](https://github.com/CyanBukkit/Codex-CTX-Guard/commit/81162aa55f0e83c93278ef8bd724276379ac1b1d) / [Contributors](https://api.github.com/repos/CyanBukkit/Codex-CTX-Guard/contributors)
 - [CyanBukkit/CustomerBedWars](https://github.com/CyanBukkit/CustomerBedWars) — [Commit](https://github.com/CyanBukkit/CustomerBedWars/commit/0d333575d620e54915d23114f731e62e24df0d68) / [Contributors](https://api.github.com/repos/CyanBukkit/CustomerBedWars/contributors)
 - [CyanBukkit/CyanBukkit-MCP](https://github.com/CyanBukkit/CyanBukkit-MCP) — [Commit](https://github.com/CyanBukkit/CyanBukkit-MCP/commit/98f59330089887bdf996928a49933778dec2c963) / [Contributors](https://api.github.com/repos/CyanBukkit/CyanBukkit-MCP/contributors)
-- [CyanBukkit/CyanDesk](https://github.com/CyanBukkit/CyanDesk) — [Commit](https://github.com/CyanBukkit/CyanDesk/commit/34a507218a24429da1c1cd5a50689526ccc8ca75) / [Contributors](https://api.github.com/repos/CyanBukkit/CyanDesk/contributors)
 - [CyanBukkit/CyanFabricTemplate](https://github.com/CyanBukkit/CyanFabricTemplate) — [Commit](https://github.com/CyanBukkit/CyanFabricTemplate/commit/327fabb80481cc4eb0ae189e3826469c92f25a91) / [Contributors](https://api.github.com/repos/CyanBukkit/CyanFabricTemplate/contributors)
 - [CyanBukkit/CyanInvite](https://github.com/CyanBukkit/CyanInvite) — [Commit](https://github.com/CyanBukkit/CyanInvite/commit/ddc16572f3116c31b7787af85c92b3402e5ecde4) / [Contributors](https://api.github.com/repos/CyanBukkit/CyanInvite/contributors)
 - [CyanBukkit/CyanMVPluginTemplate](https://github.com/CyanBukkit/CyanMVPluginTemplate) — [Commit](https://github.com/CyanBukkit/CyanMVPluginTemplate/commit/e7940be10a191e0da81c7d90f8ceeaac02cef17c) / [Contributors](https://api.github.com/repos/CyanBukkit/CyanMVPluginTemplate/contributors)
@@ -156,6 +155,7 @@
 - [OpenMCSMG/SiModuleGame-Bukkit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit) — [Commit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit/commit/9de1aa8f518d26ebbab78d5a370e0f4d2ff71cc1) / [Contributors](https://api.github.com/repos/OpenMCSMG/SiModuleGame-Bukkit/contributors)
 - [WaiGameStudio/.github](https://github.com/WaiGameStudio/.github) — [Commit](https://github.com/WaiGameStudio/.github/commit/e9043e513e09b141588c23d32879cd45abe1bb08)
 - [WaiGameStudio/GadgetsMenu](https://github.com/WaiGameStudio/GadgetsMenu) — [Commit](https://github.com/WaiGameStudio/GadgetsMenu/commit/2c9f3abd8d72eef8ed62443bf78d591ac7cfccf8)
+- [WaiGameStudio/WaiGameWiki](https://github.com/WaiGameStudio/WaiGameWiki) — [Commit](https://github.com/WaiGameStudio/WaiGameWiki/commit/6328d9472287ad6716e8d85d2b3395b72bd6f74b)
 
 </details>
 

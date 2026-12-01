@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T08:44:37Z",
+  "updated_at": "2026-12-01T16:17:56Z",
   "account_created_at": "2020-03-17T08:05:35Z",
   "public_organizations": [
     "CyanBukkit",
@@ -351,7 +351,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2023-01-05T09:02:08Z",
-      "pushed_at": "2026-11-29T07:42:50Z",
+      "pushed_at": "2026-11-30T08:44:39Z",
       "language": "Python",
       "scope": "personal"
     },
@@ -928,27 +928,6 @@
       }
     },
     {
-      "full_name": "CyanBukkit/CyanDesk",
-      "html_url": "https://github.com/CyanBukkit/CyanDesk",
-      "description": "opencaource",
-      "stargazers_count": 0,
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-11-23T08:03:14Z",
-      "pushed_at": "2026-11-26T09:08:15Z",
-      "language": "C++",
-      "scope": "organization",
-      "contribution": {
-        "commits": 23,
-        "top_commits": 708,
-        "is_lead": false,
-        "tied": false,
-        "leaders": [
-          "kunkundi"
-        ]
-      }
-    },
-    {
       "full_name": "OpenMCSMG/SiModule-Templete",
       "html_url": "https://github.com/OpenMCSMG/SiModule-Templete",
       "description": "SiMG Templete Plugin Development",
@@ -1289,11 +1268,6 @@
       "pr": null,
       "contributors": "https://api.github.com/repos/CyanBukkit/CyanBukkit-MCP/contributors"
     },
-    "CyanBukkit/CyanDesk": {
-      "commit": "https://github.com/CyanBukkit/CyanDesk/commit/34a507218a24429da1c1cd5a50689526ccc8ca75",
-      "pr": null,
-      "contributors": "https://api.github.com/repos/CyanBukkit/CyanDesk/contributors"
-    },
     "CyanBukkit/CyanFabricTemplate": {
       "commit": "https://github.com/CyanBukkit/CyanFabricTemplate/commit/327fabb80481cc4eb0ae189e3826469c92f25a91",
       "pr": null,
@@ -1463,10 +1437,15 @@
       "commit": "https://github.com/WaiGameStudio/GadgetsMenu/commit/2c9f3abd8d72eef8ed62443bf78d591ac7cfccf8",
       "pr": null,
       "contributors": null
+    },
+    "WaiGameStudio/WaiGameWiki": {
+      "commit": "https://github.com/WaiGameStudio/WaiGameWiki/commit/6328d9472287ad6716e8d85d2b3395b72bd6f74b",
+      "pr": null,
+      "contributors": null
     }
   },
   "search_totals": {
-    "external_indexed_commits": 298,
+    "external_indexed_commits": 276,
     "external_public_prs": 6
   }
 }
