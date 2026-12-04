@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T21:44:48Z",
+  "updated_at": "2026-12-04T01:14:54Z",
   "account_created_at": "2020-03-17T08:05:35Z",
   "public_organizations": [
     "CyanBukkit",
@@ -351,7 +351,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2023-01-05T09:02:08Z",
-      "pushed_at": "2026-12-01T16:17:57Z",
+      "pushed_at": "2026-12-02T21:44:49Z",
       "language": "Python",
       "scope": "personal"
     },
@@ -928,6 +928,27 @@
       }
     },
     {
+      "full_name": "CyanBukkit/PluginDownload",
+      "html_url": "https://github.com/CyanBukkit/PluginDownload",
+      "description": "玩一把就能出个对应的插件",
+      "stargazers_count": 0,
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-03T15:55:00Z",
+      "pushed_at": "2026-12-03T16:16:25Z",
+      "language": "Java",
+      "scope": "organization",
+      "contribution": {
+        "commits": 1,
+        "top_commits": 1,
+        "is_lead": true,
+        "tied": false,
+        "leaders": [
+          "SmallXY"
+        ]
+      }
+    },
+    {
       "full_name": "OpenMCSMG/SiModule-Templete",
       "html_url": "https://github.com/OpenMCSMG/SiModule-Templete",
       "description": "SiMG Templete Plugin Development",
@@ -1318,6 +1339,11 @@
       "pr": null,
       "contributors": "https://api.github.com/repos/CyanBukkit/PicoXR-Doc-MCP/contributors"
     },
+    "CyanBukkit/PluginDownload": {
+      "commit": "https://github.com/CyanBukkit/PluginDownload/commit/90585e9d961b43a9f72de69e6a6812207df0e763",
+      "pr": null,
+      "contributors": "https://api.github.com/repos/CyanBukkit/PluginDownload/contributors"
+    },
     "CyanBukkit/ZhouYiFish": {
       "commit": null,
       "pr": "https://github.com/CyanBukkit/ZhouYiFish/pull/4",
@@ -1445,7 +1471,7 @@
     }
   },
   "search_totals": {
-    "external_indexed_commits": 276,
+    "external_indexed_commits": 277,
     "external_public_prs": 6
   }
 }

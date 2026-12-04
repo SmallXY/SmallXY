@@ -27,10 +27,10 @@
 <!-- Generated from public GitHub API data. Do not edit this section by hand. -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg">
-  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：44；主要贡献组织项目：36；作品获星：41">
+  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：41">
 </picture>
 
-<sub>数据更新于 2026-12-02 21:44:48 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-04 01:14:54 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
@@ -47,14 +47,14 @@
 
 同一作品范围，按仓库创建日期排序。不是发布日，也不等同于项目实际启动日。
 
+**2026-12-03** · [PluginDownload](https://github.com/CyanBukkit/PluginDownload)<br>
+<sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-12-03 UTC</sub>
+
 **2026-11-13** · [minecraft-animation](https://github.com/CyanBukkit/minecraft-animation)<br>
 <sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-11-13 UTC</sub>
 
 **2026-10-08** · [Codex-CTX-Guard](https://github.com/CyanBukkit/Codex-CTX-Guard)<br>
 <sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-10-08 UTC</sub>
-
-**2026-05-31** · [PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP)<br>
-<sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-06-01 UTC</sub>
 
 
 ## 03 / 一起写过的世界
@@ -103,6 +103,7 @@
 | [CyanBukkit/CustomerBedWars](https://github.com/CyanBukkit/CustomerBedWars) | 1 / 1 | 0 | 2026-05-30 |
 | [CyanBukkit/CyanFabricTemplate](https://github.com/CyanBukkit/CyanFabricTemplate) | 1 / 1 | 0 | 2025-04-12 |
 | [CyanBukkit/ForgeBukkitServerDownload](https://github.com/CyanBukkit/ForgeBukkitServerDownload) | 1 / 1 | 0 | 2023-11-21 |
+| [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) | 1 / 1 | 0 | 2026-12-03 |
 | [OpenMCSMG/SiModule-ItemSpray](https://github.com/OpenMCSMG/SiModule-ItemSpray) | 1 / 1 | 0 | 2024-05-19 |
 
 </details>
@@ -131,6 +132,7 @@
 - [CyanBukkit/ForgeBukkitServerDownload](https://github.com/CyanBukkit/ForgeBukkitServerDownload) — [Commit](https://github.com/CyanBukkit/ForgeBukkitServerDownload/commit/bf9f8e0b919de9df6ceadd89c6e34ae8778fc2c7) / [Contributors](https://api.github.com/repos/CyanBukkit/ForgeBukkitServerDownload/contributors)
 - [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) — [Commit](https://github.com/CyanBukkit/NukkitPluginTemplete/commit/fab59973bef192b1b2a304fd247b7d536a5258ab) / [Contributors](https://api.github.com/repos/CyanBukkit/NukkitPluginTemplete/contributors)
 - [CyanBukkit/PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP) — [Commit](https://github.com/CyanBukkit/PicoXR-Doc-MCP/commit/58b4a378a84fcc79ad444e5fb2b59bec113d3773) / [Contributors](https://api.github.com/repos/CyanBukkit/PicoXR-Doc-MCP/contributors)
+- [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) — [Commit](https://github.com/CyanBukkit/PluginDownload/commit/90585e9d961b43a9f72de69e6a6812207df0e763) / [Contributors](https://api.github.com/repos/CyanBukkit/PluginDownload/contributors)
 - [CyanBukkit/ZhouYiFish](https://github.com/CyanBukkit/ZhouYiFish) — [PR](https://github.com/CyanBukkit/ZhouYiFish/pull/4)
 - [CyanBukkit/mcMMo](https://github.com/CyanBukkit/mcMMo) — [Commit](https://github.com/CyanBukkit/mcMMo/commit/49586f92a674848d7650b364c0f8e6397f8f9dab) / [Contributors](https://api.github.com/repos/CyanBukkit/mcMMo/contributors)
 - [CyanBukkit/minecraft-animation](https://github.com/CyanBukkit/minecraft-animation) — [Commit](https://github.com/CyanBukkit/minecraft-animation/commit/cdae76be757e70081a5c1819b97fc3e1551aa2b9) / [Contributors](https://api.github.com/repos/CyanBukkit/minecraft-animation/contributors)
