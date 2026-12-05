@@ -30,7 +30,7 @@
   <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：41">
 </picture>
 
-<sub>数据更新于 2026-12-04 01:14:54 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-05 08:04:04 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
@@ -38,8 +38,8 @@
 
 <p align="center">
 <a href="https://github.com/SmallXY/purpur-config-cnnotes"><img src="assets/generated/project-1.svg" width="420" alt="SmallXY/purpur-config-cnnotes · 10 stars"></a>
-<a href="https://github.com/CyanBukkit/CyanPriceTemplete"><img src="assets/generated/project-2.svg" width="420" alt="CyanBukkit/CyanPriceTemplete · 4 stars"></a>
-<a href="https://github.com/CyanBukkit/AVMWandMod"><img src="assets/generated/project-3.svg" width="420" alt="CyanBukkit/AVMWandMod · 4 stars"></a>
+<a href="https://github.com/CyanBukkit/AVMWandMod"><img src="assets/generated/project-2.svg" width="420" alt="CyanBukkit/AVMWandMod · 4 stars"></a>
+<a href="https://github.com/CyanBukkit/CyanPriceTemplete"><img src="assets/generated/project-3.svg" width="420" alt="CyanBukkit/CyanPriceTemplete · 4 stars"></a>
 <a href="https://github.com/SmallXY/timelines-cyanbukkit-priceandlanternmc"><img src="assets/generated/project-4.svg" width="420" alt="SmallXY/timelines-cyanbukkit-priceandlanternmc · 2 stars"></a>
 </p>
 
@@ -48,7 +48,7 @@
 同一作品范围，按仓库创建日期排序。不是发布日，也不等同于项目实际启动日。
 
 **2026-12-03** · [PluginDownload](https://github.com/CyanBukkit/PluginDownload)<br>
-<sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-12-03 UTC</sub>
+<sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-12-04 UTC</sub>
 
 **2026-11-13** · [minecraft-animation](https://github.com/CyanBukkit/minecraft-animation)<br>
 <sub>CyanBukkit / 组织 · 主要贡献者 · 最近推送 2026-11-13 UTC</sub>
@@ -78,16 +78,17 @@
 | [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) | 10 / 10 | 0 | 2026-03-16 |
 | [OpenMCSMG/SiModule-Slope](https://github.com/OpenMCSMG/SiModule-Slope) | 9 / 9 | 0 | 2024-05-07 |
 | [OpenMCSMG/SiModuleGame-Bukkit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit) | 9 / 9 | 0 | 2024-08-01 |
+| [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) | 7 / 7 | 4 | 2022-12-29 |
 | [CyanBukkit/CyanMVPluginTemplate](https://github.com/CyanBukkit/CyanMVPluginTemplate) | 7 / 7 | 0 | 2025-05-15 |
 | [OpenMCSMG/SiModule-Lollipop](https://github.com/OpenMCSMG/SiModule-Lollipop) | 7 / 7 | 0 | 2024-05-22 |
 | [OpenMCSMG/SiModule-NewBieSpawnEntity](https://github.com/OpenMCSMG/SiModule-NewBieSpawnEntity) | 7 / 7 | 0 | 2024-05-10 |
 | [OpenMCSMG/SiModule-PlantSugarbeet](https://github.com/OpenMCSMG/SiModule-PlantSugarbeet) | 7 / 7 | 0 | 2024-05-07 |
-| [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) | 6 / 6 | 4 | 2022-12-29 |
 | [CyanBukkit/BungeeRejoin](https://github.com/CyanBukkit/BungeeRejoin) | 6 / 6 | 1 | 2023-06-10 |
 | [OpenMCSMG/SiModule-Templete](https://github.com/OpenMCSMG/SiModule-Templete) | 6 / 6 | 1 | 2024-05-07 |
 | [OpenMCSMG/MCSManager-Super](https://github.com/OpenMCSMG/MCSManager-Super) | 5 / 5 | 1 | 2024-05-11 |
 | [OpenMCSMG/SiModule-GrowWheat](https://github.com/OpenMCSMG/SiModule-GrowWheat) | 5 / 5 | 0 | 2024-07-10 |
 | [CyanBukkit/FindClue](https://github.com/CyanBukkit/FindClue) | 4 / 4 | 0 | 2023-08-03 |
+| [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) | 4 / 4 | 0 | 2026-12-03 |
 | [CyanBukkit/mcMMo](https://github.com/CyanBukkit/mcMMo) | 4 / 4 | 1 | 2024-05-03 |
 | [OpenMCSMG/.github](https://github.com/OpenMCSMG/.github) | 4 / 4 | 0 | 2024-05-07 |
 | [OpenMCSMG/SiModule-TNT](https://github.com/OpenMCSMG/SiModule-TNT) | 4 / 4 | 0 | 2024-05-14 |
@@ -103,7 +104,6 @@
 | [CyanBukkit/CustomerBedWars](https://github.com/CyanBukkit/CustomerBedWars) | 1 / 1 | 0 | 2026-05-30 |
 | [CyanBukkit/CyanFabricTemplate](https://github.com/CyanBukkit/CyanFabricTemplate) | 1 / 1 | 0 | 2025-04-12 |
 | [CyanBukkit/ForgeBukkitServerDownload](https://github.com/CyanBukkit/ForgeBukkitServerDownload) | 1 / 1 | 0 | 2023-11-21 |
-| [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) | 1 / 1 | 0 | 2026-12-03 |
 | [OpenMCSMG/SiModule-ItemSpray](https://github.com/OpenMCSMG/SiModule-ItemSpray) | 1 / 1 | 0 | 2024-05-19 |
 
 </details>
@@ -114,7 +114,7 @@
 按公开默认分支 Commit、公开 PR 与公开组织 Contributors 去重；不含个人名下仓库，也不是 GitHub 全量贡献图。PR 记录不等于已合并。
 
 - [CyanBukkit/.github](https://github.com/CyanBukkit/.github) — [Commit](https://github.com/CyanBukkit/.github/commit/c23ec55d5d271e8183114299fab7bb00e4d47f6d) / [Contributors](https://api.github.com/repos/CyanBukkit/.github/contributors)
-- [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) — [Commit](https://github.com/CyanBukkit/AVMWandMod/commit/37790603090b0567e2b9464977a36dc3be0eebee) / [Contributors](https://api.github.com/repos/CyanBukkit/AVMWandMod/contributors)
+- [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) — [Commit](https://github.com/CyanBukkit/AVMWandMod/commit/684f3e4380e5b7f5e26159e7655b61689ae050f9) / [PR](https://github.com/CyanBukkit/AVMWandMod/pull/1) / [Contributors](https://api.github.com/repos/CyanBukkit/AVMWandMod/contributors)
 - [CyanBukkit/AreYouDie](https://github.com/CyanBukkit/AreYouDie) — [Commit](https://github.com/CyanBukkit/AreYouDie/commit/865e12eac9f943287b50357c95c5cfd1dede60ec) / [Contributors](https://api.github.com/repos/CyanBukkit/AreYouDie/contributors)
 - [CyanBukkit/BukkitGenesis](https://github.com/CyanBukkit/BukkitGenesis) — [Commit](https://github.com/CyanBukkit/BukkitGenesis/commit/9de3d55493b781f9303478e78405f836969b556d) / [Contributors](https://api.github.com/repos/CyanBukkit/BukkitGenesis/contributors)
 - [CyanBukkit/BungeeRejoin](https://github.com/CyanBukkit/BungeeRejoin) — [Commit](https://github.com/CyanBukkit/BungeeRejoin/commit/7d0762747b9545958fa62b5b20b40a80936714b5) / [Contributors](https://api.github.com/repos/CyanBukkit/BungeeRejoin/contributors)
@@ -132,7 +132,7 @@
 - [CyanBukkit/ForgeBukkitServerDownload](https://github.com/CyanBukkit/ForgeBukkitServerDownload) — [Commit](https://github.com/CyanBukkit/ForgeBukkitServerDownload/commit/bf9f8e0b919de9df6ceadd89c6e34ae8778fc2c7) / [Contributors](https://api.github.com/repos/CyanBukkit/ForgeBukkitServerDownload/contributors)
 - [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) — [Commit](https://github.com/CyanBukkit/NukkitPluginTemplete/commit/fab59973bef192b1b2a304fd247b7d536a5258ab) / [Contributors](https://api.github.com/repos/CyanBukkit/NukkitPluginTemplete/contributors)
 - [CyanBukkit/PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP) — [Commit](https://github.com/CyanBukkit/PicoXR-Doc-MCP/commit/58b4a378a84fcc79ad444e5fb2b59bec113d3773) / [Contributors](https://api.github.com/repos/CyanBukkit/PicoXR-Doc-MCP/contributors)
-- [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) — [Commit](https://github.com/CyanBukkit/PluginDownload/commit/90585e9d961b43a9f72de69e6a6812207df0e763) / [Contributors](https://api.github.com/repos/CyanBukkit/PluginDownload/contributors)
+- [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) — [Commit](https://github.com/CyanBukkit/PluginDownload/commit/ad83b1b721bf6ea95157446747cdec57baa025be) / [Contributors](https://api.github.com/repos/CyanBukkit/PluginDownload/contributors)
 - [CyanBukkit/ZhouYiFish](https://github.com/CyanBukkit/ZhouYiFish) — [PR](https://github.com/CyanBukkit/ZhouYiFish/pull/4)
 - [CyanBukkit/mcMMo](https://github.com/CyanBukkit/mcMMo) — [Commit](https://github.com/CyanBukkit/mcMMo/commit/49586f92a674848d7650b364c0f8e6397f8f9dab) / [Contributors](https://api.github.com/repos/CyanBukkit/mcMMo/contributors)
 - [CyanBukkit/minecraft-animation](https://github.com/CyanBukkit/minecraft-animation) — [Commit](https://github.com/CyanBukkit/minecraft-animation/commit/cdae76be757e70081a5c1819b97fc3e1551aa2b9) / [Contributors](https://api.github.com/repos/CyanBukkit/minecraft-animation/contributors)
