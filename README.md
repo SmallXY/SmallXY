@@ -27,20 +27,20 @@
 <!-- Generated from public GitHub API data. Do not edit this section by hand. -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg">
-  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：41">
+  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：53">
 </picture>
 
-<sub>数据更新于 2026-12-12 14:55:52 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-13 13:38:02 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
 个人项目，以及我在组织中提交数第一（含并列）的项目。按 Star 排序，排除 Fork、归档和介绍仓库。
 
 <p align="center">
-<a href="https://github.com/SmallXY/purpur-config-cnnotes"><img src="assets/generated/project-1.svg" width="420" alt="SmallXY/purpur-config-cnnotes · 10 stars"></a>
-<a href="https://github.com/CyanBukkit/AVMWandMod"><img src="assets/generated/project-2.svg" width="420" alt="CyanBukkit/AVMWandMod · 4 stars"></a>
+<a href="https://github.com/SmallXY/purpur-config-cnnotes"><img src="assets/generated/project-1.svg" width="420" alt="SmallXY/purpur-config-cnnotes · 11 stars"></a>
+<a href="https://github.com/CyanBukkit/AVMWandMod"><img src="assets/generated/project-2.svg" width="420" alt="CyanBukkit/AVMWandMod · 5 stars"></a>
 <a href="https://github.com/CyanBukkit/CyanPriceTemplete"><img src="assets/generated/project-3.svg" width="420" alt="CyanBukkit/CyanPriceTemplete · 4 stars"></a>
-<a href="https://github.com/SmallXY/timelines-cyanbukkit-priceandlanternmc"><img src="assets/generated/project-4.svg" width="420" alt="SmallXY/timelines-cyanbukkit-priceandlanternmc · 2 stars"></a>
+<a href="https://github.com/SmallXY/timelines-cyanbukkit-priceandlanternmc"><img src="assets/generated/project-4.svg" width="420" alt="SmallXY/timelines-cyanbukkit-priceandlanternmc · 3 stars"></a>
 </p>
 
 ## 02 / 最近种下的想法
@@ -75,10 +75,10 @@
 | [OpenMCSMG/SiModule-BuildAndPlace](https://github.com/OpenMCSMG/SiModule-BuildAndPlace) | 13 / 13 | 0 | 2024-05-07 |
 | [CyanBukkit/CyanMenu](https://github.com/CyanBukkit/CyanMenu) | 11 / 11 | 1 | 2025-03-10 |
 | [CyanBukkit/CyanPriceTemplete](https://github.com/CyanBukkit/CyanPriceTemplete) | 10 / 10 | 4 | 2025-03-23 |
-| [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) | 10 / 10 | 0 | 2026-03-16 |
+| [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) | 10 / 10 | 1 | 2026-03-16 |
 | [OpenMCSMG/SiModule-Slope](https://github.com/OpenMCSMG/SiModule-Slope) | 9 / 9 | 0 | 2024-05-07 |
 | [OpenMCSMG/SiModuleGame-Bukkit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit) | 9 / 9 | 0 | 2024-08-01 |
-| [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) | 7 / 7 | 4 | 2022-12-29 |
+| [CyanBukkit/AVMWandMod](https://github.com/CyanBukkit/AVMWandMod) | 7 / 7 | 5 | 2022-12-29 |
 | [CyanBukkit/CyanMVPluginTemplate](https://github.com/CyanBukkit/CyanMVPluginTemplate) | 7 / 7 | 0 | 2025-05-15 |
 | [OpenMCSMG/SiModule-Lollipop](https://github.com/OpenMCSMG/SiModule-Lollipop) | 7 / 7 | 0 | 2024-05-22 |
 | [OpenMCSMG/SiModule-NewBieSpawnEntity](https://github.com/OpenMCSMG/SiModule-NewBieSpawnEntity) | 7 / 7 | 0 | 2024-05-10 |
@@ -92,12 +92,12 @@
 | [CyanBukkit/mcMMo](https://github.com/CyanBukkit/mcMMo) | 4 / 4 | 1 | 2024-05-03 |
 | [OpenMCSMG/.github](https://github.com/OpenMCSMG/.github) | 4 / 4 | 0 | 2024-05-07 |
 | [OpenMCSMG/SiModule-TNT](https://github.com/OpenMCSMG/SiModule-TNT) | 4 / 4 | 0 | 2024-05-14 |
-| [CyanBukkit/CyanBukkit-MCP](https://github.com/CyanBukkit/CyanBukkit-MCP) | 3 / 3 | 1 | 2026-05-26 |
+| [CyanBukkit/CyanBukkit-MCP](https://github.com/CyanBukkit/CyanBukkit-MCP) | 3 / 3 | 2 | 2026-05-26 |
 | [CyanBukkit/CyanInvite](https://github.com/CyanBukkit/CyanInvite) | 3 / 3 | 0 | 2025-03-10 |
 | [OpenMCSMG/SiModule-AllMusicAddon](https://github.com/OpenMCSMG/SiModule-AllMusicAddon) | 3 / 3 | 0 | 2024-05-14 |
 | [CyanBukkit/AreYouDie](https://github.com/CyanBukkit/AreYouDie) | 2 / 2 | 0 | 2026-01-12 |
 | [CyanBukkit/BukkitGenesis](https://github.com/CyanBukkit/BukkitGenesis) · 已归档 | 2 / 2 | 1 | 2024-10-12 |
-| [CyanBukkit/PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP) | 2 / 2 | 0 | 2026-05-31 |
+| [CyanBukkit/PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP) | 2 / 2 | 1 | 2026-05-31 |
 | [CyanBukkit/minecraft-animation](https://github.com/CyanBukkit/minecraft-animation) | 2 / 2 | 0 | 2026-11-13 |
 | [OpenMCSMG/SiModule-SoundPack](https://github.com/OpenMCSMG/SiModule-SoundPack) | 2 / 2 | 0 | 2024-07-08 |
 | [CyanBukkit/Codex-CTX-Guard](https://github.com/CyanBukkit/Codex-CTX-Guard) | 1 / 1 | 0 | 2026-10-08 |
