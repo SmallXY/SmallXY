@@ -30,7 +30,7 @@
   <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：53">
 </picture>
 
-<sub>数据更新于 2026-12-16 11:48:54 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-17 06:09:28 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
@@ -156,7 +156,7 @@
 - [OpenMCSMG/SiModule-Templete](https://github.com/OpenMCSMG/SiModule-Templete) — [Commit](https://github.com/OpenMCSMG/SiModule-Templete/commit/07a6066bc09d2c335c1cd100f345b151c0526ff7) / [Contributors](https://api.github.com/repos/OpenMCSMG/SiModule-Templete/contributors)
 - [OpenMCSMG/SiModuleGame-Bukkit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit) — [Commit](https://github.com/OpenMCSMG/SiModuleGame-Bukkit/commit/9de1aa8f518d26ebbab78d5a370e0f4d2ff71cc1) / [Contributors](https://api.github.com/repos/OpenMCSMG/SiModuleGame-Bukkit/contributors)
 - [WaiGameStudio/.github](https://github.com/WaiGameStudio/.github) — [Commit](https://github.com/WaiGameStudio/.github/commit/e9043e513e09b141588c23d32879cd45abe1bb08)
-- [WaiGameStudio/GadgetsMenu](https://github.com/WaiGameStudio/GadgetsMenu) — [Commit](https://github.com/WaiGameStudio/GadgetsMenu/commit/2c9f3abd8d72eef8ed62443bf78d591ac7cfccf8)
+- [WaiGameStudio/GadgetsMenu](https://github.com/WaiGameStudio/GadgetsMenu) — [Commit](https://github.com/WaiGameStudio/GadgetsMenu/commit/dbb3428ba371698c5dd97b2e50251beccfaf2a55)
 - [WaiGameStudio/WaiGameWiki](https://github.com/WaiGameStudio/WaiGameWiki) — [Commit](https://github.com/WaiGameStudio/WaiGameWiki/commit/6328d9472287ad6716e8d85d2b3395b72bd6f74b)
 
 </details>
