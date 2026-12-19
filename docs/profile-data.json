@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:38:27Z",
+  "updated_at": "2026-12-19T05:29:16Z",
   "account_created_at": "2020-03-17T08:05:35Z",
   "public_organizations": [
     "CyanBukkit",
@@ -351,7 +351,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2023-01-05T09:02:08Z",
-      "pushed_at": "2026-12-17T06:09:29Z",
+      "pushed_at": "2026-12-18T05:38:28Z",
       "language": "Python",
       "scope": "personal"
     },
@@ -949,6 +949,27 @@
       }
     },
     {
+      "full_name": "CyanBukkit/PHP-7.4",
+      "html_url": "https://github.com/CyanBukkit/PHP-7.4",
+      "description": "单项 Grokbot",
+      "stargazers_count": 0,
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-12-18T16:28:53Z",
+      "pushed_at": "2026-12-18T17:31:38Z",
+      "language": "C",
+      "scope": "organization",
+      "contribution": {
+        "commits": 1,
+        "top_commits": 2,
+        "is_lead": false,
+        "tied": false,
+        "leaders": [
+          "cursoragent"
+        ]
+      }
+    },
+    {
       "full_name": "OpenMCSMG/SiModule-Templete",
       "html_url": "https://github.com/OpenMCSMG/SiModule-Templete",
       "description": "SiMG Templete Plugin Development",
@@ -1334,6 +1355,11 @@
       "pr": null,
       "contributors": "https://api.github.com/repos/CyanBukkit/NukkitPluginTemplete/contributors"
     },
+    "CyanBukkit/PHP-7.4": {
+      "commit": "https://github.com/CyanBukkit/PHP-7.4/commit/2caa2f2fd3cd645c12bb08790bf57e0b83d1c9c4",
+      "pr": "https://github.com/CyanBukkit/PHP-7.4/pull/1",
+      "contributors": "https://api.github.com/repos/CyanBukkit/PHP-7.4/contributors"
+    },
     "CyanBukkit/PicoXR-Doc-MCP": {
       "commit": "https://github.com/CyanBukkit/PicoXR-Doc-MCP/commit/58b4a378a84fcc79ad444e5fb2b59bec113d3773",
       "pr": null,
@@ -1471,7 +1497,7 @@
     }
   },
   "search_totals": {
-    "external_indexed_commits": 283,
-    "external_public_prs": 7
+    "external_indexed_commits": 284,
+    "external_public_prs": 8
   }
 }

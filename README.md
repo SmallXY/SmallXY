@@ -27,10 +27,10 @@
 <!-- Generated from public GitHub API data. Do not edit this section by hand. -->
 <picture>
   <source media="(max-width: 600px)" srcset="assets/generated/stats-mobile.svg">
-  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：45；主要贡献组织项目：37；作品获星：53">
+  <img src="assets/generated/stats.svg" width="100%" alt="个人非 Fork 仓库：11；参与外部仓库：46；主要贡献组织项目：37；作品获星：53">
 </picture>
 
-<sub>数据更新于 2026-12-18 05:38:27 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
+<sub>数据更新于 2026-12-19 05:29:16 UTC · 仅公开数据 · [统计口径](docs/profile.md#统计口径)</sub>
 
 ## 01 / 被星光选中的作品
 
@@ -131,6 +131,7 @@
 - [CyanBukkit/FindClue](https://github.com/CyanBukkit/FindClue) — [Commit](https://github.com/CyanBukkit/FindClue/commit/ff9936373c4edd999a568ff00895dea9fffc64a5) / [Contributors](https://api.github.com/repos/CyanBukkit/FindClue/contributors)
 - [CyanBukkit/ForgeBukkitServerDownload](https://github.com/CyanBukkit/ForgeBukkitServerDownload) — [Commit](https://github.com/CyanBukkit/ForgeBukkitServerDownload/commit/bf9f8e0b919de9df6ceadd89c6e34ae8778fc2c7) / [Contributors](https://api.github.com/repos/CyanBukkit/ForgeBukkitServerDownload/contributors)
 - [CyanBukkit/NukkitPluginTemplete](https://github.com/CyanBukkit/NukkitPluginTemplete) — [Commit](https://github.com/CyanBukkit/NukkitPluginTemplete/commit/fab59973bef192b1b2a304fd247b7d536a5258ab) / [Contributors](https://api.github.com/repos/CyanBukkit/NukkitPluginTemplete/contributors)
+- [CyanBukkit/PHP-7.4](https://github.com/CyanBukkit/PHP-7.4) — [Commit](https://github.com/CyanBukkit/PHP-7.4/commit/2caa2f2fd3cd645c12bb08790bf57e0b83d1c9c4) / [PR](https://github.com/CyanBukkit/PHP-7.4/pull/1) / [Contributors](https://api.github.com/repos/CyanBukkit/PHP-7.4/contributors)
 - [CyanBukkit/PicoXR-Doc-MCP](https://github.com/CyanBukkit/PicoXR-Doc-MCP) — [Commit](https://github.com/CyanBukkit/PicoXR-Doc-MCP/commit/58b4a378a84fcc79ad444e5fb2b59bec113d3773) / [Contributors](https://api.github.com/repos/CyanBukkit/PicoXR-Doc-MCP/contributors)
 - [CyanBukkit/PluginDownload](https://github.com/CyanBukkit/PluginDownload) — [Commit](https://github.com/CyanBukkit/PluginDownload/commit/ad83b1b721bf6ea95157446747cdec57baa025be) / [Contributors](https://api.github.com/repos/CyanBukkit/PluginDownload/contributors)
 - [CyanBukkit/ZhouYiFish](https://github.com/CyanBukkit/ZhouYiFish) — [PR](https://github.com/CyanBukkit/ZhouYiFish/pull/4)
